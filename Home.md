@@ -1,4 +1,4 @@
-D8Rules (pronounced DateRules) is a library and DSL for defining, working with and generating sets of infinite dates.
+D8Rules (pronounced DateRules) is a library and [DSL](http://en.wikipedia.org/wiki/Domain-specific_language) for defining, working with and generating sets of infinite dates.
 
 Often we need to work with or generate date schedules, calendar sets or lists of public holidays. D8rules provides the ability to define infinite date schedules and work with those sets.
 
