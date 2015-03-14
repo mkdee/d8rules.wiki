@@ -12,3 +12,5 @@ The below example covers the Australian public holidays.   Please note that the 
 
     holidays = */1/1 | */1/26 | skip(easter,*/4/25) | */4/25 | */12/25 | */12/26
     skip(holidays, weekend)
+
+The code contained is for a C# based web service.   The backend uses [Antlr](http://www.antlr.org/) for parsing the text and Nunit for logging.
